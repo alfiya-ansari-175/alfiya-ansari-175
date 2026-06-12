@@ -6,11 +6,11 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-alfiya--ansari175-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alfiya-ansari175/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-alfiya--ansari--175.github.io-70A5FD?style=flat-square&logo=github&logoColor=white)](https://alfiya-ansari-175.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-alfiya--ansari175-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alfiyaansari42/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-alfiya--ansari--42.github.io-70A5FD?style=flat-square&logo=github&logoColor=white)](https://alfiya-ansari-42.github.io/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-alfiyaansari-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/alfiyaansari/code)
 [![Email](https://img.shields.io/badge/Email-alfiyaansari175%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alfiyaansari175@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=alfiya-ansari-175&color=70A5FD&style=flat-square&label=Profile+Views)](https://github.com/alfiya-ansari-175)
+[![Profile Views](https://komarev.com/ghpvc/?username=alfiya-ansari-42&color=70A5FD&style=flat-square&label=Profile+Views)](https://github.com/alfiya-ansari-42)
 
 </div>
 
@@ -50,8 +50,8 @@ class AlfiyaAnsari:
     def contact(self):
         return {
             "email":     "alfiyaansari175@gmail.com",
-            "linkedin":  "linkedin.com/in/alfiya-ansari175",
-            "portfolio": "alfiya-ansari-175.github.io",
+            "linkedin":  "linkedin.com/in/alfiyaansari42",
+            "portfolio": "alfiya-ansari-42.github.io",
             "kaggle":    "kaggle.com/alfiyaansari"
         }
 
@@ -110,11 +110,11 @@ print(me.motto())
 
 <div align="center">
 
-<a href="https://github.com/alfiya-ansari-175">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=alfiya-ansari-175&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
+<a href="https://github.com/alfiya-ansari-42">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=alfiya-ansari-42&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
 </a>
-<a href="https://github.com/alfiya-ansari-175">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfiya-ansari-175&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
+<a href="https://github.com/alfiya-ansari-42">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfiya-ansari-42&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
 </a>
 
 </div>
@@ -125,7 +125,7 @@ print(me.motto())
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=alfiya-ansari-175&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://github.com/alfiya-ansari-175)
+[![GitHub Streak](https://streak-stats.demolab.com?user=alfiya-ansari-42&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://github.com/alfiya-ansari-42)
 
 </div>
 
@@ -135,7 +135,7 @@ print(me.motto())
 
 <div align="center">
 
-[![Alfiya's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=alfiya-ansari-175&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/alfiya-ansari-175)
+[![Alfiya's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=alfiya-ansari-42&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/alfiya-ansari-42)
 
 </div>
 
@@ -145,7 +145,7 @@ print(me.motto())
 
 <div align="center">
 
-[![Trophy](https://github-profile-trophy.vercel.app/?username=alfiya-ansari-175&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/alfiya-ansari-175)
+[![Trophy](https://github-profile-trophy.vercel.app/?username=alfiya-ansari-42&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/alfiya-ansari-42)
 
 </div>
 
@@ -206,12 +206,12 @@ print(me.motto())
 
 | 🗂️ Project | 🛠️ Stack | 🎯 Key Highlights |
 |:---|:---|:---|
-| [**🏙️ Bayut UAE Real Estate Intelligence Dashboard**](https://github.com/alfiya-ansari-175/Data-Science-Portfolio/tree/main/Tableau%20-%20Bayut%20Property%20Sales%20Intelligence) | SQL · Python · Pandas · Tableau | Cleaned **41K listings**, analyzed **AED 156.7B** total sales, identified **AED 13.6M** 2022 price peak |
-| [**🏠 Real Estate Fair Value & Overpricing Detector**](https://github.com/alfiya-ansari-175/Data-Science-Portfolio/tree/main/Real-Estate%20Fair%20Value%20%26%20Overpricing%20Predictor) | Python · LightGBM · XGBoost · Scikit-learn | **231 engineered features**, MAE 189K (XGBoost), **99.78% coverage** on P10–P90 intervals |
-| [**🏥 Hospital Admission Analytics & Forecasting**](https://github.com/alfiya-ansari-175/Data-Science-Portfolio/tree/main/Hospital%20Admission%20Analytics%20%26%20Predictive%20Modeling%20Platform) | Python · XGBoost · Streamlit · Seaborn | **68% multiclass accuracy** on 3,152 test samples; live Streamlit risk-assessment dashboard |
-| [**🔍 Fraud Detection with PySpark & Gradient Boosting**](https://github.com/alfiya-ansari-175/Data-Science-Portfolio/tree/main/PySpark%20Analysis%20for%20Better%20Fraud%20Detection%20with%20Gradient%20Boosting) | PySpark · Spark MLlib · Python | **98.7% accuracy**, 1.00 precision, 0.987 recall on distributed fraud pipeline |
-| [**⚠️ Workplace Safety Risk Intelligence Platform**](https://github.com/alfiya-ansari-175/Data-Science-Portfolio/tree/main/Workplace%20Safety%20Risk%20Intelligence%20Platform) | Python · Deep Learning · TensorFlow | AI-powered accident severity prediction & safety risk classification |
-| [**📉 Customer Churn Prediction Dashboard**](https://github.com/alfiya-ansari-175/Data-Science-Portfolio/tree/main/StreamChurn%20AI%20%E2%80%94%20Predicting%20OTT%20User%20Churn%20Using%20Machine%20Learning) | Python · Scikit-learn · Streamlit | End-to-end churn prediction for OTT platform with interactive ML dashboard |
+| [**🏙️ Bayut UAE Real Estate Intelligence Dashboard**](https://github.com/alfiya-ansari-42/Data-Science-Portfolio/tree/main/Tableau%20-%20Bayut%20Property%20Sales%20Intelligence) | SQL · Python · Pandas · Tableau | Cleaned **41K listings**, analyzed **AED 156.7B** total sales, identified **AED 13.6M** 2022 price peak |
+| [**🏠 Real Estate Fair Value & Overpricing Detector**](https://github.com/alfiya-ansari-42/Data-Science-Portfolio/tree/main/Real-Estate%20Fair%20Value%20%26%20Overpricing%20Predictor) | Python · LightGBM · XGBoost · Scikit-learn | **231 engineered features**, MAE 189K (XGBoost), **99.78% coverage** on P10–P90 intervals |
+| [**🏥 Hospital Admission Analytics & Forecasting**](https://github.com/alfiya-ansari-42/Data-Science-Portfolio/tree/main/Hospital%20Admission%20Analytics%20%26%20Predictive%20Modeling%20Platform) | Python · XGBoost · Streamlit · Seaborn | **68% multiclass accuracy** on 3,152 test samples; live Streamlit risk-assessment dashboard |
+| [**🔍 Fraud Detection with PySpark & Gradient Boosting**](https://github.com/alfiya-ansari-42/Data-Science-Portfolio/tree/main/PySpark%20Analysis%20for%20Better%20Fraud%20Detection%20with%20Gradient%20Boosting) | PySpark · Spark MLlib · Python | **98.7% accuracy**, 1.00 precision, 0.987 recall on distributed fraud pipeline |
+| [**⚠️ Workplace Safety Risk Intelligence Platform**](https://github.com/alfiya-ansari-42/Data-Science-Portfolio/tree/main/Workplace%20Safety%20Risk%20Intelligence%20Platform) | Python · Deep Learning · TensorFlow | AI-powered accident severity prediction & safety risk classification |
+| [**📉 Customer Churn Prediction Dashboard**](https://github.com/alfiya-ansari-42/Data-Science-Portfolio/tree/main/StreamChurn%20AI%20%E2%80%94%20Predicting%20OTT%20User%20Churn%20Using%20Machine%20Learning) | Python · Scikit-learn · Streamlit | End-to-end churn prediction for OTT platform with interactive ML dashboard |
 
 </div>
 
@@ -294,8 +294,8 @@ print(me.motto())
 
 *"Data tells stories — I make them impossible to ignore."*
 
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alfiya-ansari175/)
-[![Portfolio](https://img.shields.io/badge/View%20Portfolio-70A5FD?style=for-the-badge&logo=github&logoColor=white)](https://alfiya-ansari-175.github.io/)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alfiyaansari42/)
+[![Portfolio](https://img.shields.io/badge/View%20Portfolio-70A5FD?style=for-the-badge&logo=github&logoColor=white)](https://alfiya-ansari-42.github.io/)
 [![Email](https://img.shields.io/badge/Send%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alfiyaansari175@gmail.com)
 
 </div>
