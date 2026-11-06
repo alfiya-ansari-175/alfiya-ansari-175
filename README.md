@@ -49,7 +49,7 @@ class AlfiyaAnsari:
     
     def contact(self):
         return {
-            "email":     "alfiyaansari175@gmail.com",
+            "email":     "alfiyaansari42x@gmail.com",
             "linkedin":  "linkedin.com/in/alfiyaansari42",
             "portfolio": "alfiya-ansari-42.github.io",
             "kaggle":    "kaggle.com/alfiyaansari"
